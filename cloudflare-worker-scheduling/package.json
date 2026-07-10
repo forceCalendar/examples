@@ -1,0 +1,13 @@
+{
+  "name": "forcecalendar-example-cloudflare-worker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "smoke": "node smoke-test.mjs"
+  },
+  "dependencies": {
+    "@forcecalendar/core": "^2.3.0"
+  }
+}

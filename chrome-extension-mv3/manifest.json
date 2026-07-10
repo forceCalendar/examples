@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "forceCalendar MV3 Demo",
+  "version": "1.0.0",
+  "description": "The forceCalendar Web Component under Manifest V3's strict CSP - no eval, no remote code.",
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

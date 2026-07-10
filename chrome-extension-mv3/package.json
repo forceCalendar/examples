@@ -1,0 +1,10 @@
+{
+  "name": "forcecalendar-example-chrome-mv3",
+  "private": true,
+  "type": "module",
+  "scripts": { "vendor": "node vendor.mjs" },
+  "dependencies": {
+    "@forcecalendar/core": "^2.3.0",
+    "@forcecalendar/interface": "^1.1.0"
+  }
+}

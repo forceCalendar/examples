@@ -1,0 +1,11 @@
+modules:
+  jira:projectPage:
+    - key: forcecalendar-sprint-calendar
+      resource: main
+      title: Sprint Calendar
+resources:
+  - key: main
+    path: static
+app:
+  runtime:
+    name: nodejs22.x
