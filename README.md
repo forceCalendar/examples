@@ -6,6 +6,7 @@ forceCalendar was built for the most hostile of them all (Salesforce Lightning L
 
 | Example | Platform | What it shows |
 |---|---|---|
+| [`vanilla-vite`](vanilla-vite/) | Any browser | The 60-second starter - [open it in StackBlitz](https://stackblitz.com/github/forceCalendar/examples/tree/main/vanilla-vite) and drag events around immediately |
 | [`cloudflare-worker-scheduling`](cloudflare-worker-scheduling/) | Cloudflare Workers | `@forcecalendar/core` as a server-side scheduling engine at the edge: RRULE expansion, conflict detection, ICS export — in a runtime that bans `eval` |
 | [`chrome-extension-mv3`](chrome-extension-mv3/) | Chrome Extensions (Manifest V3) | The `<forcecal-main>` Web Component under MV3's strict CSP: no remote code, no eval, everything bundled |
 | [`sharepoint-spfx-webpart`](sharepoint-spfx-webpart/) | SharePoint / Microsoft Teams (SPFx) | A calendar web part for Microsoft 365 pages and Teams tabs |
